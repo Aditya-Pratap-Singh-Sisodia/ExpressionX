@@ -1,0 +1,8 @@
+train: E:\Deep Learning\Adi's Project - Object Classification\Emotion-Recognition-1\train
+val:  E:\Deep Learning\Adi's Project - Object Classification\Emotion-Recognition-1\valid
+test: E:\Deep Learning\Adi's Project - Object Classification\Emotion-Recognition-1\test
+
+
+# for classification you can supply class names:
+names: ['Unlabeled', 'fear', 'disgust', 'surprise','happy', 'sad', 'angry', 'neutral']   
+nc: 8

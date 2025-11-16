@@ -1,0 +1,8 @@
+test
+train 
+valid
+runs\classify\predict
+runs\classify\train
+runs\classify\val
+yolo11n-cls.pt
+yolo11n.pt
